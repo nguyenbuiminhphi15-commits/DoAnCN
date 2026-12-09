@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Trợ lý người mù</title>
+</head>
+<body>
+<div id="status" role="status" aria-live="polite">Chạm một góc màn hình để bắt đầu</div>
+<div id="latency">Latency: -- ms</div>
+<main id="grid">
+  <button id="btn-camera" aria-label="Mở camera">📷<span>Mở camera</span></button>
+  <button id="btn-ask" aria-label="Trước mặt có gì">👁<span>Trước mặt có gì</span></button>
+  <button id="btn-nav" aria-label="Chỉ đường đến">🧭<span>Chỉ đường đến...</span></button>
+  <button id="btn-mic" aria-label="Giữ một giây để bật tắt giọng nói">🎤<span>Giữ 1 giây: Giọng nói</span></button>
+</main>
+<video id="video" playsinline muted autoplay></video>
+<script src="app.js"></script>
+</body>
+</html>
