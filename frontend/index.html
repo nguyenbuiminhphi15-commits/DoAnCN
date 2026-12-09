@@ -10,14 +10,26 @@
 </head>
 <body>
 <div id="status" role="status" aria-live="polite">Chạm một góc màn hình để bắt đầu</div>
-<div id="latency">Latency: -- ms</div>
 <main id="grid">
-  <button id="btn-camera" aria-label="Mở camera">📷<span>Mở camera</span></button>
+  <button id="btn-camera" aria-label="Mở camera" aria-pressed="false">📷<span>Mở camera</span></button>
   <button id="btn-ask" aria-label="Trước mặt có gì">👁<span>Trước mặt có gì</span></button>
+  <section id="camera-panel" aria-label="Khung hiển thị camera trực tiếp">
+    <div id="camera-viewport">
+      <video id="video" playsinline muted autoplay></video>
+      <div id="camera-placeholder" aria-live="polite">
+        <div class="placeholder-icon" aria-hidden="true">📷</div>
+        <div id="placeholder-text">Camera đang tắt — Nhấn "Mở camera" để bắt đầu</div>
+      </div>
+    </div>
+    <div id="camera-meta" aria-live="polite">
+      <span id="cam-state">Camera: Đang tắt</span>
+      <span id="ws-state">Kết nối: Chưa bật</span>
+      <span id="latency">Latency: -- ms</span>
+    </div>
+  </section>
   <button id="btn-nav" aria-label="Chỉ đường đến">🧭<span>Chỉ đường đến...</span></button>
-  <button id="btn-mic" aria-label="Giữ một giây để bật tắt giọng nói">🎤<span>Giữ 1 giây: Giọng nói</span></button>
+  <button id="btn-mic" aria-label="Giữ một giây để bật tắt giọng nói" aria-pressed="false">🎤<span>Giữ 1 giây: Giọng nói</span></button>
 </main>
-<video id="video" playsinline muted autoplay></video>
 <script src="app.js"></script>
 </body>
 </html>
